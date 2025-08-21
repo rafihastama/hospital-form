@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "nama": "Budi Santoso",
+    "nik": "1234567890123456",
+    "diagnosa": "Demam Tinggi",
+    "tanggalMasuk": "2025-08-19",
+    "dokter": "dr. Andi",
+    "ruangan": "Ruang A"
+  },
+  {
+    "id": 2,
+    "nama": "Siti Aminah",
+    "nik": "9876543210987654",
+    "diagnosa": "Pneumonia",
+    "tanggalMasuk": "2025-08-18",
+    "dokter": "dr. Budi",
+    "ruangan": "Ruang B"
+  },
+  {
+    "id": 3,
+    "nama": "Ahmad Fauzi",
+    "nik": "1111222233334444",
+    "diagnosa": "Diare Akut",
+    "tanggalMasuk": "2025-08-17",
+    "dokter": "dr. Citra",
+    "ruangan": "Ruang C"
+  },
+  {
+    "id": 4,
+    "nama": "Dewi Lestari",
+    "nik": "5555666677778888",
+    "diagnosa": "Hipertensi",
+    "tanggalMasuk": "2025-08-16",
+    "dokter": "dr. Dedi",
+    "ruangan": "Ruang D"
+  },
+  {
+    "id": 5,
+    "nama": "Joko Widodo",
+    "nik": "9999000011112222",
+    "diagnosa": "Covid-19",
+    "tanggalMasuk": "2025-08-15",
+    "dokter": "dr. Eka",
+    "ruangan": "Ruang E"
+  },
+  {
+    "id": 6,
+    "nama": "Maria Ulfa",
+    "nik": "4444333322221111",
+    "diagnosa": "Demam Berdarah",
+    "tanggalMasuk": "2025-08-14",
+    "dokter": "dr. Fajar",
+    "ruangan": "Ruang F"
+  },
+  {
+    "id": 7,
+    "nama": "Agus Salim",
+    "nik": "1212121212121212",
+    "diagnosa": "Asma",
+    "tanggalMasuk": "2025-08-13",
+    "dokter": "dr. Gita",
+    "ruangan": "Ruang G"
+  },
+  {
+    "id": 8,
+    "nama": "Lina Marlina",
+    "nik": "3434343434343434",
+    "diagnosa": "Gagal Ginjal",
+    "tanggalMasuk": "2025-08-12",
+    "dokter": "dr. Hana",
+    "ruangan": "Ruang H"
+  },
+  {
+    "id": 9,
+    "nama": "Ridwan Kamil",
+    "nik": "5656565656565656",
+    "diagnosa": "Stroke",
+    "tanggalMasuk": "2025-08-11",
+    "dokter": "dr. Indra",
+    "ruangan": "Ruang I"
+  },
+  {
+    "id": 10,
+    "nama": "Nur Aisyah",
+    "nik": "7878787878787878",
+    "diagnosa": "Malaria",
+    "tanggalMasuk": "2025-08-10",
+    "dokter": "dr. Joko",
+    "ruangan": "Ruang J"
+  }
+]
