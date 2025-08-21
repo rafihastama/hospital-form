@@ -38,7 +38,7 @@ export default function Pasien() {
                     const data = await res.json()
                     setPatients(data)
                     setLoading(false)
-                }, 1000)
+                }, 500)
             } catch (error) {
                 console.error('Failed to fetch patients:', error)
             }

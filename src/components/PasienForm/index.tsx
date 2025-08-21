@@ -67,7 +67,7 @@ export default function PasienForm({ onClose, onAddPatient }: PasienFormProps) {
             toast.success('Pasien berhasil ditambahkan!')
             form.reset()
             setLoading(false)
-        }, 1000)
+        }, 500)
     } catch (error) {
         console.error('Error adding patient:', error)
     }
